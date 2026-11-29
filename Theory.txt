@@ -1,0 +1,8 @@
+Linker:
+Combines object files and libraries into one executable file after translation.
+
+Loader:
+Loads the executable into memory along with needed libraries so it can run.
+
+Difference:
+Linker happens when building the executable file, while loader happens when running the program to put it in memory.
