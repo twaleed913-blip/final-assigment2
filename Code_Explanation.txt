@@ -1,0 +1,18 @@
+process_creation.c:
+Creates a child process using fork(). If fork() returns 0 it is the child, if > 0 it is the parent, and getpid() prints the PID.
+
+Linux commands:
+- sleep 300 &: runs in background.
+- jobs: shows background jobs.
+- ps aux | grep sleep: finds the sleep process and PID.
+- kill <PID>: stops the process.
+- kill -STOP <PID> and kill -CONT <PID>: pauses and resumes the process.
+
+file1.c and file2.c:
+file1.c has hello() and file2.c calls it in main(). Compiling both together links them into output_program.
+
+simple_program.c:
+Prints a simple message. ldd simple_program shows its shared libraries.
+
+Makefile:
+Compiles the C files with gcc and cleans binaries with make clean.
