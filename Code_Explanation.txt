@@ -1,5 +1,5 @@
 process_creation.c:
-Creates a child process using fork(). If fork() returns 0 it is the child, if > 0 it is the parent, and getpid() prints the PID.
+Creates a child process using fork(). If fork() returns 0 it is the child, if greater than 0 it is the parent, and if it fails it returns -1. getpid() prints the PID of the current process (parent or child).
 
 Linux commands:
 - sleep 300 &: runs in background.
@@ -15,4 +15,4 @@ simple_program.c:
 Prints a simple message. ldd simple_program shows its shared libraries.
 
 Makefile:
-Compiles the C files with gcc and cleans binaries with make clean.
+Builds all targets (process_creation, output_program, and simple_program) with gcc.
